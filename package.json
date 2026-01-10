@@ -20,7 +20,17 @@
   "homepage": "https://github.com/gmhpericol/async-job-scheduler#readme",
   "devDependencies": {
     "@types/node": "^25.0.3",
+    "prisma": "^5.22.0",
     "ts-node": "^10.9.2",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.16"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.22.0"
+  },
+   "scripts": {
+    "test": "vitest",
+    "test:watch": "vitest --watch",
+    "test:run": "vitest run"
   }
 }
